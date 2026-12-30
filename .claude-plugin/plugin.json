@@ -7,7 +7,7 @@
   "homepage": "https://www.zelitho.com",
   "license": "MIT",
   "keywords": ["ai-visibility", "citations", "content"],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.zelitho.com/docs/mcp-connector",
   "supportUrl": "https://docs.zelitho.com/docs/mcp-connector",
   "privacyPolicyUrl": "https://www.zelitho.com/privacy-policy/",
