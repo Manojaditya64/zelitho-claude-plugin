@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zelitho": {
+      "type": "http",
+      "url": "https://app.zelitho.com/mcp"
+    }
+  }
+}
