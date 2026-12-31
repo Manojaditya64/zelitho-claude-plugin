@@ -1,7 +1,7 @@
 {
   "name": "zelitho",
   "displayName": "Zelitho",
-  "version": "1.0.1",
+  "version": "1.0.0",
   "description": "Read your Zelitho AI visibility results in Claude: which buyer questions AI answers leave you out of, and write a page for one of them.",
   "author": { "name": "Zelitho LLC", "email": "support@zelitho.com", "url": "https://www.zelitho.com" },
   "homepage": "https://www.zelitho.com",
